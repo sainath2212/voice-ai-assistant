@@ -1,0 +1,3 @@
+# This is a placeholder for the Whisper base model
+# In a real implementation, this would be the actual model file (~140MB)
+# Download from: https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.bin 
